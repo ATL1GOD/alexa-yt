@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "mi musica",
+      "invocationName": "la rockola",
       "intents": [
         {
           "name": "PlaySongIntent",
@@ -15,13 +15,90 @@
             "pon {query}",
             "reproduce {query}",
             "toca {query}",
-            "escuchar {query}",
-            "quiero escuchar {query}",
             "pon la canción {query}",
-            "reproduce la canción {query}",
-            "pon música de {query}",
             "busca {query}"
           ]
+        },
+        {
+          "name": "QueueSongIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "agrega {query} a la cola",
+            "después pon {query}",
+            "encola {query}",
+            "pon después {query}"
+          ]
+        },
+        {
+          "name": "PlayAlbumIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "pon el álbum {query}",
+            "reproduce el álbum {query}",
+            "pon el disco {query}",
+            "reproduce el disco {query}"
+          ]
+        },
+        {
+          "name": "PlayPlaylistIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "pon la playlist {query}",
+            "pon una playlist de {query}",
+            "pon una lista de reproducción de {query}",
+            "pon música de {query}",
+            "pon éxitos de {query}"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "slots": [],
+          "samples": [
+            "qué canción es esta",
+            "cómo se llama esta canción",
+            "qué está sonando",
+            "quién canta esta canción"
+          ]
+        },
+        {
+          "name": "ShuffleQueueIntent",
+          "slots": [],
+          "samples": [
+            "mezcla la cola",
+            "pon en aleatorio",
+            "revuelve las canciones"
+          ]
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
         },
         {
           "name": "AMAZON.PauseIntent",
